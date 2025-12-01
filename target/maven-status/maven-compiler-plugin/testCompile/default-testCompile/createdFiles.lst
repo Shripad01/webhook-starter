@@ -1,0 +1,3 @@
+com\example\webhookstarter\startup\StartupRunnerTest.class
+com\example\webhookstarter\service\SalaryQueryServiceTest$ExpectedRow.class
+com\example\webhookstarter\service\SalaryQueryServiceTest.class
